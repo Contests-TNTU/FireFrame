@@ -34,3 +34,11 @@ git ls-files --cached --others --exclude-standard -- .knowledge/
 ```
 
 Once the changes are committed, pin the snapshot by using `git ls-tree -r --name-only <commit> -- .knowledge/` instead and recording the commit in the [current-state specification](current-state.md).
+
+## Planned: insurer value for perennial crops
+
+The [English implementation plan](insurer-value/plan.md) uses the [business brief](../../data/business/README.md) to extend the [insurer evidence topic](../../.knowledge/data-products/wildfire-evidence.md). These are **future documentation checks**, not results from an insurer pilot or part of the accepted snapshot above.
+
+- [ ] REQ-011 — Explain how an agricultural insurer could prioritise exposure reviews, policyholder outreach, and post-fire inspections. Name a decision owner and a measurable comparison for each; distinguish proposed monitoring from the current prototype.
+- [ ] REQ-012 — Attribute market figures and third-party deployments to dated sources. Distinguish Spain as a candidate commercial market, Ukraine as a candidate pilot, and Portugal as the demo; imply no FireFrame customer relationship.
+- [ ] REQ-013 — Reproduce the brief's illustrative EUR 30,000 annual subscription and the insurer's break-even condition. Keep insured exposure, vendor revenue, and unproven savings separate. Verify navigation, citations, and the refreshed snapshot before accepting the topic.
