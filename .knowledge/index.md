@@ -16,4 +16,5 @@ okf_version: "0.2"
 * [Domain](domain/) - observations, reliability, and trust interpretation.
 * [Architecture](architecture/) - current processing flows and implementation boundaries.
 * [Data](data/) - primary demo and secondary validation datasets.
+* [Hackathon](hackathon/) - CASSINI contest conditions: challenges, evaluation criteria, rules, Ukraine stage, and recommendations.
 

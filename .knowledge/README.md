@@ -19,6 +19,9 @@ defines the project vocabulary and relationships.
 - `domain/` — wildfire observation and reliability concepts.
 - `architecture/` — implemented processing flows and boundaries.
 - `data/` — curated demo and validation datasets.
+- `hackathon/` — conditions of the current CASSINI Hackathon edition:
+  challenges, evaluation criteria, rules, the Ukraine stage, and
+  submission recommendations.
 - `references/` — reserved for copied, versioned external materials or
   run instructions when they are needed by the bundle.
 
@@ -28,8 +31,12 @@ use YAML frontmatter with a required `type`, cite project sources in
 
 ## Maintenance
 
-Keep claims tied to repository sources. Distinguish implemented behavior
+Keep claims tied to repository sources or, for contest conditions, to
+official organiser pages and documents. Distinguish implemented behavior
 from the product vision, mark uncertain or evolving concepts `draft`, and
 update the root [change log](log.md) when the bundle changes materially.
+Give edition-specific contest facts a `stale_after` timestamp, record
+discrepancies between organiser sources instead of resolving them
+silently, and keep organiser requirements apart from team interpretation.
 Do not duplicate large datasets or credentials in this bundle; describe
 and link to their repository locations instead.

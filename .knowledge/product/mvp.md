@@ -68,4 +68,4 @@ fusion pipeline is already implemented.[^geojson-readme][^trust-readme]
 [^geojson-readme]: Usage and output examples in the fire GeoJSON module README.
 [^trust-readme]: Method descriptions and limitations in the trust-rate README.
 
-Related concepts: [ontology](../ontology.md), [reliability model](../domain/reliability.md), [data overview](../data/index.md).
+Related concepts: [ontology](../ontology.md), [reliability model](../domain/reliability.md), [data overview](../data/index.md), [hackathon challenges](../hackathon/challenges.md).

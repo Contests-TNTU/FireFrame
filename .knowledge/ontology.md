@@ -14,6 +14,15 @@ sources:
   - id: processing-pipeline
     resource: /architecture/pipeline.md
     title: Processing Pipeline
+  - id: hackathon-edition
+    resource: /hackathon/edition.md
+    title: 12th CASSINI Hackathon - EU Space for Peace and Resilience
+  - id: hackathon-evaluation
+    resource: /hackathon/evaluation.md
+    title: CASSINI Hackathon Evaluation Criteria
+  - id: hackathon-rules
+    resource: /hackathon/rules.md
+    title: CASSINI Hackathon Participation and Submission Rules
 ---
 
 # Purpose
@@ -57,7 +66,34 @@ the product idea; it is not a formal interchange schema.
 5. Treat satellite, UAV, weather, terrain, and infrastructure layers as different evidence types, not interchangeable ground truth.
 6. Preserve uncertainty and provenance when multiple observations are combined; do not imply a fused operational product exists until implemented.
 
+# Contest concepts
+
+These terms describe the hackathon in which FireFrame takes part, not
+wildfire information.
+
+| Concept | Meaning |
+|---|---|
+| **Hackathon Edition** | One numbered CASSINI Hackathon with its theme, challenges, locations, and timeline. |
+| **Challenge** | A problem area defined by an edition; every submission links to at least one. |
+| **Local Hackathon** | Stage 1 of an edition at one location; it selects one winning team. |
+| **European Finals (Demo Day)** | Stage 2, where local winners pitch online for the overall prizes. |
+| **Team** | 3-8 eligible participants with one coordinator. |
+| **Submission** | A team's project page with the required package items, marked completed by the deadline. |
+| **Award Criterion** | One of three equally weighted scoring dimensions, each worth 0-5 points. |
+
+## Contest relationships
+
+- A **Hackathon Edition** defines **Challenges** and **Award Criteria**, runs one **Local Hackathon** per location, and ends with the **European Finals**.
+- A **Team** makes exactly one **Submission** at one **Local Hackathon**; the **Submission** links to at least one **Challenge**.
+- Every **Submission** is scored against each **Award Criterion** at both stages.
+- The winning **Submission** of each **Local Hackathon** goes to the **European Finals**.
+
+## Contest modeling rules
+
+1. Keep organiser requirements, cited to organiser sources, apart from the team's interpretation of them.
+2. Give edition-specific facts a `stale_after` time, and record disagreements between organiser sources instead of choosing one silently.
+
 # Links
 
-See the [reliability model](domain/reliability.md), [processing pipeline](architecture/pipeline.md), and [MVP context](product/mvp.md).
+See the [reliability model](domain/reliability.md), [processing pipeline](architecture/pipeline.md), and [MVP context](product/mvp.md). Contest terms are detailed in the [hackathon section](hackathon/index.md), especially the [edition overview](hackathon/edition.md), [evaluation criteria](hackathon/evaluation.md), and [rules](hackathon/rules.md).
 

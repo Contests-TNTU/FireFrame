@@ -2,3 +2,4 @@
 
 ## 2026-11-28
 * **Creation**: Established the FireFrame OKF v0.2 knowledge bundle, including product, domain, architecture, data, and ontology concepts.
+* **Addition**: Added the `hackathon/` section on the 12th CASSINI Hackathon and its Ukrainian stage: edition overview, challenges, evaluation criteria, rules, Ukraine stage, resources, and recommendations. All seven concepts are time-bound with `stale_after`. Extended the ontology with contest concepts and the guide with rules for official external sources.
