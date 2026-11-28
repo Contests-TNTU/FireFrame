@@ -1,0 +1,14 @@
+metadata:
+  generated: "2026-11-28"
+  source_spec: ../../requirements-checklist.md#planned-insurer-value-for-perennial-crops
+  target_plan: ../plan.md
+summary:
+  total_requirements: 3
+  covered_requirements: 3
+  missing_requirements: 0
+requirements:
+  - {req_id: REQ-011, plan_items: ["2.1", "2.2"]}
+  - {req_id: REQ-012, plan_items: ["1.1", "2.1"]}
+  - {req_id: REQ-013, plan_items: ["2.2", "3.1"]}
+missing_requirements: []
+orphan_plan_items: []
