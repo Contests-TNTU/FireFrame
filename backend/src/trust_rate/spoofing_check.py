@@ -12,8 +12,8 @@ spoofing by shifting the reported position by OFFSETS metres in a random directi
 check that the reliability drops.
 
 Usage:
-    .venv/Scripts/python gnss_spoofing/spoofing_check.py                          # plot 1 preburn photos vs preburn ortho
-    .venv/Scripts/python gnss_spoofing/spoofing_check.py --photos "NADIRPlots/Hanna Hammock/plot 1/duringburn/raw_rgb_jpg"
+    .venv/Scripts/python backend/src/trust_rate/spoofing_check.py                          # plot 1 preburn photos vs preburn ortho
+    .venv/Scripts/python backend/src/trust_rate/spoofing_check.py --photos "NADIRPlots/Hanna Hammock/plot 1/duringburn/raw_rgb_jpg"
 """
 from __future__ import annotations
 

@@ -50,20 +50,54 @@ GNSS можна підробити, а зображення з камери — 
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python -m pip install -r gnss_spoofing\requirements.txt
+.venv\Scripts\python -m pip install -r backend\src\trust_rate\requirements.txt
 
 # фото до пожежі проти ортофото до пожежі (той самий ранок)
-.venv\Scripts\python gnss_spoofing\spoofing_check.py --every 2
+.venv\Scripts\python backend\src\trust_rate\spoofing_check.py --every 2
 
 # фото під час пожежі проти ортофото після пожежі
-.venv\Scripts\python gnss_spoofing\spoofing_check.py --ortho "NADIRPlots/Hanna Hammock/plot 1/postburn/plot1_postburn_ortho.tif" --photos "NADIRPlots/Hanna Hammock/plot 1/duringburn/raw_rgb_jpg" --every 5 --out outputs/spoofing_duringburn.csv
+.venv\Scripts\python backend\src\trust_rate\spoofing_check.py --ortho "NADIRPlots/Hanna Hammock/plot 1/postburn/plot1_postburn_ortho.tif" --photos "NADIRPlots/Hanna Hammock/plot 1/duringburn/raw_rgb_jpg" --every 5 --out outputs/spoofing_duringburn.csv
 
 # те саме + GeoJSON для карти (повідомлена позиція, лінія до реальної, статус)
-.venv\Scripts\python gnss_spoofing\spoofing_check.py --every 2 --geojson outputs\drone_reliability.geojson
+.venv\Scripts\python backend\src\trust_rate\spoofing_check.py --every 2 --geojson outputs\drone_reliability.geojson
 ```
 
 Результати: `outputs/spoofing_check.csv` (кожне фото × кожен зсув) і, з `--geojson`,
 RFC 7946 `FeatureCollection` (відкривається на https://geojson.io).
+
+## Поле `trust_rate` у даних дрона (`data/drone`)
+
+`add_trust_rate.py` дописує рівень довіри до GNSS у GeoJSON дрона (наприклад, межі пожежі
+з `data/drone`). Кожен об'єкт зв'язується з фото, з якого його отримано:
+
+1. за назвою фото — якщо в `properties` є `photo` (наприклад, `"MAX_0011.JPG"`);
+2. інакше за найближчим часом `time` (ISO 8601, бажано з часовим поясом;
+   без поясу вважається UTC) у межах `--max-dt` секунд (за замовчуванням 5).
+
+Нові поля в `properties`:
+
+| поле | значення |
+|---|---|
+| `trust_rate` | 0–1 або `null` — рівень довіри до GNSS дрона |
+| `trust_status` | `ok` / `suspected_spoofing` / `unverified` |
+| `trust_photo` | фото, з якого взято оцінку |
+| `trust_dt_s` | різниця в часі з цим фото, с (0 — якщо за назвою) |
+
+Об'єкт без пари (немає `photo`/`time` або фото не перевірене) отримує `trust_rate: null`,
+`trust_status: "unverified"`.
+
+```powershell
+# 1. оцінки довіри по фото (чесний GNSS і симуляція 50 м)
+.venv\Scripts\python backend\src\trust_rate\spoofing_check.py --every 2 --geojson outputs\drone_reliability.geojson
+
+# 2. дописати trust_rate -> data\drone\<назва>_trust.geojson
+.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_contours.geojson
+
+# демо: ті самі дані, але GNSS підмінено на 50 м
+.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_contours.geojson --spoof-offset 50
+```
+
+`--inplace` перезаписує вхідний файл замість `<назва>_trust.geojson`.
 
 ## Результати (FLAME 3, Hanna Hammock, plot 1)
 
