@@ -16,6 +16,9 @@ Verified European (**Copernicus / ERA5**) GeoJSON (RFC 7946, `[lon, lat]`) and g
 | `pinhao_kml_burn_cell.geojson` | 1 polygon | Ground-truth prescribed burn cell boundary from `BurnedAreaUAV` KML |
 | `pinhao_terrain_dem_slope.geojson` | 541 features (`236 KB`) | **Copernicus DEM GLO-30 (30 m)** aggregated `~120 m` grid (`626.7–936.7 m` elev, slope `0.0–34.5°`, `uphill_dir`, `slope_fire_risk`: `5` Very Steep, `34` Steep, `292` Moderate, `209` Flat) + `uav_terrain_check` point (`730.2 m`, slope `3.1°`) |
 | `copernicus_dem_pinhao_slope.png` | `240×240` | Georeferenced 30 m terrain slope + hillshade PNG overlay (`pinhaoBounds`) for `Leaflet L.imageOverlay` |
+| `pinhao_burn_severity_dnbr_ndvi.geojson` | 103 features (`48 KB`) | **Sentinel-2A L2A** pre/post (`2019-02-24` vs `2019-03-16`) `60 m` cells with `dNBR >= 0.10`: Mod+ core scar **`20.96 ha`** (vs EFFIS `23 ha`), total `38.12 ha`, core NDVI drop **`0.585 → 0.318`** (`dNDVI +0.267`), USGS severity (`48` Low, `38` Mod-Low, `17` Mod-High) |
+| `sentinel2_pinhao_dnbr_overlay.png` | `240×240` RGBA | Transparent-background georeferenced **dNBR Burn Severity** overlay (`pinhaoBounds`) for `Leaflet L.imageOverlay` |
+| `sentinel2_pinhao_ndvi_dnbr_comparison.png` | 4-panel figure | Pre/Post NDVI, vegetation loss (`dNDVI`), and Burn Severity (`dNBR`) verification figure for agro-insurance / pitch |
 | `sentinel2_pinhao_2019-03-01_rgb.png` | `240×240` | **Sentinel-2B L2A** True Color (10 m/px) on fire day (`11:33:35 UTC`, smoke plume visible ~73 min before UAV photos) |
 | `sentinel2_pinhao_2019-03-01_swir.png` | `121×121` | **Sentinel-2B L2A** SWIR (`B12/B11/B04`, 20 m/px, `max B12=15092`, active flaming fronts glowing on the ridge) |
 | `sentinel2_pinhao_2019-03-16_swir.png` | `120×120` | Post-fire SWIR burn scar (`2019-03-16`, `6.85%` cloud) |
