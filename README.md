@@ -48,3 +48,7 @@
 | Vitaly Brevus        | Consultant                      |
 | Vladyslav Cherkashyn | Data Researcher                 |
 | Dmytro Sokolov       | Data Researcher                 |
+
+### Agent configuration
+
+Project skills and custom agent definitions belong in [`.agents/`](.agents/README.md).
