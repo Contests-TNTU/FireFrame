@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24994,
+          30.66009
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2023-02-26T16:00",
+        "temperature_c": 21.8,
+        "relative_humidity_pct": 77,
+        "wind_speed_kmh": 7.8,
+        "wind_from_deg": 283.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 100,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24994,
+          30.66009
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2023-02-26T17:00",
+        "temperature_c": 22.9,
+        "relative_humidity_pct": 73,
+        "wind_speed_kmh": 7.2,
+        "wind_from_deg": 276.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 100,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24994,
+          30.66009
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2023-02-26T18:00",
+        "temperature_c": 23.7,
+        "relative_humidity_pct": 68,
+        "wind_speed_kmh": 7.6,
+        "wind_from_deg": 275.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 100,
+        "precipitation_mm": 0.1,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -84.24994,
+            30.66009
+          ],
+          [
+            -84.245259,
+            30.659738
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "wind_spread_vector",
+        "timestamp_utc": "2023-02-26T18:00",
+        "wind_speed_kmh": 7.6,
+        "spread_towards": "E"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24994,
+          30.66009
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2023-02-26T19:00",
+        "temperature_c": 24.2,
+        "relative_humidity_pct": 64,
+        "wind_speed_kmh": 7.3,
+        "wind_from_deg": 279.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 40,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24994,
+          30.66009
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2023-02-26T20:00",
+        "temperature_c": 25.8,
+        "relative_humidity_pct": 57,
+        "wind_speed_kmh": 8.7,
+        "wind_from_deg": 263.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 29,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    }
+  ]
+}

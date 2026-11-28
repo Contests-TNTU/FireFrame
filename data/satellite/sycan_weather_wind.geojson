@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.15194,
+          42.8505
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2022-10-27T19:00",
+        "temperature_c": 7.2,
+        "relative_humidity_pct": 31,
+        "wind_speed_kmh": 9.0,
+        "wind_from_deg": 203.0,
+        "spread_towards": "NE",
+        "cloud_cover_pct": 93,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.15194,
+          42.8505
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2022-10-27T20:00",
+        "temperature_c": 8.7,
+        "relative_humidity_pct": 27,
+        "wind_speed_kmh": 9.8,
+        "wind_from_deg": 197.0,
+        "spread_towards": "N",
+        "cloud_cover_pct": 69,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.15194,
+          42.8505
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2022-10-27T21:00",
+        "temperature_c": 9.5,
+        "relative_humidity_pct": 28,
+        "wind_speed_kmh": 9.6,
+        "wind_from_deg": 200.0,
+        "spread_towards": "N",
+        "cloud_cover_pct": 66,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -121.15194,
+            42.8505
+          ],
+          [
+            -121.150054,
+            42.854299
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "wind_spread_vector",
+        "timestamp_utc": "2022-10-27T21:00",
+        "wind_speed_kmh": 9.6,
+        "spread_towards": "N"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.15194,
+          42.8505
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2022-10-27T22:00",
+        "temperature_c": 10.0,
+        "relative_humidity_pct": 28,
+        "wind_speed_kmh": 9.0,
+        "wind_from_deg": 203.0,
+        "spread_towards": "NE",
+        "cloud_cover_pct": 75,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.15194,
+          42.8505
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2022-10-27T23:00",
+        "temperature_c": 9.8,
+        "relative_humidity_pct": 29,
+        "wind_speed_kmh": 8.6,
+        "wind_from_deg": 202.0,
+        "spread_towards": "N",
+        "cloud_cover_pct": 73,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-19",
+        "fwi": 0.87,
+        "effis_danger_class": "Very Low",
+        "ffmc": 80.66,
+        "dmc": 7.18,
+        "dc": 12.66,
+        "isi": 1.74,
+        "bui": 7.02,
+        "temp_c": 19.7,
+        "rh_pct": 52,
+        "wind_kmh": 7.0,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-20",
+        "fwi": 4.47,
+        "effis_danger_class": "Very Low",
+        "ffmc": 85.62,
+        "dmc": 8.67,
+        "dc": 16.27,
+        "isi": 4.51,
+        "bui": 8.54,
+        "temp_c": 21.7,
+        "rh_pct": 54,
+        "wind_kmh": 13.4,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-21",
+        "fwi": 8.14,
+        "effis_danger_class": "Low",
+        "ffmc": 86.07,
+        "dmc": 10.08,
+        "dc": 20.47,
+        "isi": 7.75,
+        "bui": 9.98,
+        "temp_c": 25.0,
+        "rh_pct": 62,
+        "wind_kmh": 22.9,
+        "rain_mm": 0.4,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-22",
+        "fwi": 8.76,
+        "effis_danger_class": "Low",
+        "ffmc": 86.12,
+        "dmc": 11.35,
+        "dc": 24.57,
+        "isi": 7.88,
+        "bui": 11.28,
+        "temp_c": 24.4,
+        "rh_pct": 65,
+        "wind_kmh": 23.1,
+        "rain_mm": 0.2,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-23",
+        "fwi": 8.39,
+        "effis_danger_class": "Low",
+        "ffmc": 86.72,
+        "dmc": 12.94,
+        "dc": 29.13,
+        "isi": 6.95,
+        "bui": 12.89,
+        "temp_c": 27.0,
+        "rh_pct": 60,
+        "wind_kmh": 18.9,
+        "rain_mm": 0.2,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-24",
+        "fwi": 5.12,
+        "effis_danger_class": "Very Low",
+        "ffmc": 86.77,
+        "dmc": 14.32,
+        "dc": 33.62,
+        "isi": 3.86,
+        "bui": 14.29,
+        "temp_c": 26.6,
+        "rh_pct": 65,
+        "wind_kmh": 7.1,
+        "rain_mm": 0.1,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-25",
+        "fwi": 5.43,
+        "effis_danger_class": "Low",
+        "ffmc": 86.82,
+        "dmc": 15.75,
+        "dc": 37.88,
+        "isi": 3.87,
+        "bui": 15.73,
+        "temp_c": 25.3,
+        "rh_pct": 62,
+        "wind_kmh": 7.0,
+        "rain_mm": 0.3,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.26737764932945,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.64509
+            ],
+            [
+              -84.23250235067054,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.67509
+            ],
+            [
+              -84.26737764932945,
+              30.64509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Hanna Hammock (FLAME 3)",
+        "date": "2023-02-26",
+        "fwi": 5.58,
+        "effis_danger_class": "Low",
+        "ffmc": 86.5,
+        "dmc": 16.87,
+        "dc": 41.85,
+        "isi": 3.81,
+        "bui": 16.87,
+        "temp_c": 23.7,
+        "rh_pct": 68,
+        "wind_kmh": 7.6,
+        "rain_mm": 0.1,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    }
+  ]
+}
