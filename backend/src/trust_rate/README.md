@@ -65,14 +65,61 @@ python -m venv .venv
 Результати: `outputs/spoofing_check.csv` (кожне фото × кожен зсув) і, з `--geojson`,
 RFC 7946 `FeatureCollection` (відкривається на https://geojson.io).
 
+## Відео дрона: GNSS проти руху камери — `video_trust.py`
+
+Для відео (BurnedAreaUAV, `data/drone/fire_history.geojson`) ортофото з координатами немає, тому
+перевірка інша: **куди GNSS каже, що дрон зрушив, проти того, як реально зрушила камера**.
+
+1. Кадри беруться так само, як у `fire_geojson.video_to_geojson`
+   (`frame_index = round(i · interval · fps)`), тож `frame_index` і `time` збігаються з даними Романа.
+2. **Рух камери (візуальна одометрія):** однакові точки між сусідніми кадрами (SIFT + RANSAC),
+   проєкція на землю тією ж моделлю камери, що й у `fire_geojson` (висота 24,9 м, курс 313,3°,
+   нахил −28,9°, поле зору 55,28°); медіанний зсув точок = крок камери, кроки сумуються.
+   Верхні 35 % кадру (горизонт) і точки далі 150 м не використовуються.
+3. **Трек GNSS:** дрон зависає в точці (чесний сигнал). Атаки симулюються поверх:
+   `jump` — стрибок на `--jump-m` м у момент `--attack-at-s`; `drift` — відтягування
+   `--drift-mps` м/с від `--attack-at-s`; напрям `--attack-dir-deg` (від півночі).
+4. **Розбіжність** = |зсув за GNSS − зсув за камерою| → та сама формула довіри, поріг 0.5.
+
+Рух камери рахується один раз (~1,5 хв) і кешується в `outputs/video_motion.csv`.
+
+```powershell
+.venv\Scripts\python backend\src\trust_rate\video_trust.py --video original_prescribed_burn_video.mp4
+.venv\Scripts\python backend\src\trust_rate\video_trust.py --video original_prescribed_burn_video.mp4 --scenario jump --jump-m 50
+.venv\Scripts\python backend\src\trust_rate\video_trust.py --video original_prescribed_burn_video.mp4 --scenario drift --drift-mps 1
+```
+
+Результат: `outputs/video_trust_<сценарій>.json` — для кожного кадру `frame_index`, `time`,
+зсув за GNSS і за камерою, розбіжність, `trust_rate`, `status`, плюс `detected_at_s`.
+
+**Результати** (відео 15 хв, 902 кадри з кроком 1 с, атака на 300-й секунді):
+
+| сценарій | хибні тривоги | виявлено |
+|---|---|---|
+| чесний GNSS | 0/902, мінімальна довіра 0.87 | — |
+| стрибок 50 м | 0/300 | одразу (0 с) |
+| відтягування 1 м/с | 0/300 | через 22 с |
+| відтягування 0.3 м/с | 0/301 | через 72 с |
+| відтягування 0.1 м/с | 0/301 | через 218 с |
+
+Усі 901 крок зіставились; накопичена похибка руху камери за 15 хв — 7,3 м (нижче порогу ~19 м).
+
+**Обмеження:** немає справжньої телеметрії GNSS на кожен кадр — чесний трек = зависання в
+одній точці (як у `fire_geojson`); поворот камери враховується як зсув; накопичена похибка
+одометрії росте з часом (на довших польотах потрібна прив'язка до карти, як у `spoofing_check.py`).
+
 ## Поле `trust_rate` у даних дрона (`data/drone`)
 
 `add_trust_rate.py` дописує рівень довіри до GNSS у GeoJSON дрона (наприклад, межі пожежі
 з `data/drone`). Кожен об'єкт зв'язується з фото, з якого його отримано:
 
 1. за назвою фото — якщо в `properties` є `photo` (наприклад, `"MAX_0011.JPG"`);
-2. інакше за найближчим часом `time` (ISO 8601, бажано з часовим поясом;
+2. за номером кадру `frame_index` — для відео (`video_trust.py`);
+3. інакше за найближчим часом `time` (ISO 8601, бажано з часовим поясом;
    без поясу вважається UTC) у межах `--max-dt` секунд (за замовчуванням 5).
+
+Джерело оцінок (`--reliability`): `outputs/video_trust_<сценарій>.json` (відео) або
+`outputs/drone_reliability.geojson` (фото, `spoofing_check.py --geojson`).
 
 Нові поля в `properties`:
 
@@ -81,23 +128,30 @@ RFC 7946 `FeatureCollection` (відкривається на https://geojson.io
 | `trust_rate` | 0–1 або `null` — рівень довіри до GNSS дрона |
 | `trust_status` | `ok` / `suspected_spoofing` / `unverified` |
 | `trust_photo` | фото, з якого взято оцінку |
-| `trust_dt_s` | різниця в часі з цим фото, с (0 — якщо за назвою) |
+| `trust_dt_s` | різниця в часі з цим фото/кадром, с (0 — якщо за назвою або `frame_index`) |
+| `gnss_offset_m` | (відео) симульований зсув GNSS-позиції, м |
 
 Об'єкт без пари (немає `photo`/`time` або фото не перевірене) отримує `trust_rate: null`,
 `trust_status: "unverified"`.
 
 ```powershell
-# 1. оцінки довіри по фото (чесний GNSS і симуляція 50 м)
-.venv\Scripts\python backend\src\trust_rate\spoofing_check.py --every 2 --geojson outputs\drone_reliability.geojson
+# відео Романа: чесний GNSS -> усі контури з trust_rate
+.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_history.geojson --reliability outputs\video_trust_honest.json --out outputs\fire_history_honest.geojson
 
-# 2. дописати trust_rate -> data\drone\<назва>_trust.geojson
-.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_contours.geojson
+# демо атаки: контури там, куди їх поставив би дрон з підміненим GNSS, + trust_rate
+.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_history.geojson --reliability outputs\video_trust_jump.json --shift-by-gnss --out outputs\fire_history_jump.geojson
 
-# демо: ті самі дані, але GNSS підмінено на 50 м
-.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_contours.geojson --spoof-offset 50
+# фото (spoofing_check.py --geojson): чесний GNSS і симуляція 50 м
+.venv\Scripts\python backend\src\trust_rate\add_trust_rate.py data\drone\fire_contours.geojson --reliability outputs\drone_reliability.geojson --spoof-offset 50
 ```
 
-`--inplace` перезаписує вхідний файл замість `<назва>_trust.geojson`.
+`--shift-by-gnss` зсуває геометрію на симульований зсув GNSS — так видно, що під атакою вся
+пожежа «переїжджає» на карті, а `trust_rate` попереджає, що координатам не можна вірити.
+`--out` — свій вихідний файл; без нього `<назва>_trust.geojson` поруч із вхідним;
+`--inplace` перезаписує вхідний файл.
+
+Результат на `fire_history.geojson` (4675 контурів, 902 кадри): чесний GNSS — усі 4675 `ok`;
+стрибок 50 м на 300-й с — 3267 `suspected_spoofing`; відтягування 1 м/с — 3160.
 
 ## Результати (FLAME 3, Hanna Hammock, plot 1)
 
