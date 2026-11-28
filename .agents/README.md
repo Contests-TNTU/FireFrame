@@ -3,12 +3,13 @@
 Каталог `.agents/` є канонічним розташуванням skills і вихідних файлів custom
 agents цього репозиторію.
 
-- `.agents/skills/` автоматично виявляється GitHub Copilot як проєктні skills.
-- `.agents/agents/` містить вихідні файли custom agents.
-- `.github/agents` є символьним посиланням на `.agents/agents`, оскільки VS Code
-  виявляє custom agents лише за цим стандартним шляхом.
+- Додавайте навички до [`skills/`](skills/) як `<назва>/SKILL.md`. GitHub Copilot
+  підтримує цей каталог без окремої копії в `.github/skills/`.
+- Створюйте профілі агентів у [`agents/`](agents/) як `<назва>.agent.md`.
+  [`.github/agents`](../.github/agents) — символьне посилання на цей самий каталог,
+  а не друге місце для редагування.
 - [SOURCES.md](SOURCES.md) фіксує першоджерела, версії та спосіб встановлення.
 
-Правила репозиторію залишаються в [`.github/`](../.github/): конституція має
-найвищий пріоритет, а `copilot-instructions.md` і модульні інструкції є
-обов'язковими для агентів і skills.
+Серед правил репозиторію найвищий пріоритет має [конституція](../.github/constitution.md).
+Дотримуйтеся [загальних інструкцій Copilot](../.github/copilot-instructions.md),
+а під час редагування визначень — також [вимог до профілів і навичок](../.github/instructions/agent-definitions.instructions.md).
