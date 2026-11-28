@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1519375,
+          42.8505034
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:26 19:00:51",
+        "altitude_m_asl": 1568.589,
+        "filename": "00001.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1391382,
+          42.8626443
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:27 17:47:06",
+        "altitude_m_asl": 1587.94,
+        "filename": "00002.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1372784,
+          42.8632344
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:27 19:00:22",
+        "altitude_m_asl": 1569.66,
+        "filename": "00003.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1343706,
+          42.8668436
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:27 15:40:23",
+        "altitude_m_asl": 1566.773,
+        "filename": "00276.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1536759,
+          42.8523807
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:26 18:32:15",
+        "altitude_m_asl": 1578.658,
+        "filename": "00277.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1443014,
+          42.8509184
+        ]
+      },
+      "properties": {
+        "layer": "uav_frame_exif",
+        "datetime_local_pdt": "2022:10:25 16:53:52",
+        "altitude_m_asl": 1572.822,
+        "filename": "00278.JPG"
+      }
+    }
+  ]
+}
