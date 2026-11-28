@@ -34,8 +34,11 @@ project overview.[^readme]
   evidence to support post-fire assessment and recovery workflows.
 
 The [wildfire evidence product](../data-products/wildfire-evidence.md)
-shows how an insurer could trace a perimeter to its source. These are
-intended uses, not evidence of deployed customer workflows.
+shows how an insurer could trace a perimeter to its source. The
+[insurer value concept](../data-products/insurer-value.md) describes
+candidate underwriting, prevention, and claims decisions and how to test
+their value. These are intended uses, not evidence of deployed customer
+workflows, partnerships, or proven savings.
 
 ## MVP focus
 
@@ -69,4 +72,4 @@ fusion pipeline is already implemented.[^geojson-readme][^trust-readme]
 [^geojson-readme]: Usage and output examples in the fire GeoJSON module README.
 [^trust-readme]: Method descriptions and limitations in the trust-rate README.
 
-Related concepts: [ontology](../ontology.md), [reliability model](../domain/reliability.md), [data overview](../data/index.md), [hackathon challenges](../hackathon/challenges.md).
+Related concepts: [ontology](../ontology.md), [reliability model](../domain/reliability.md), [data overview](../data/index.md), [hackathon challenges](../hackathon/challenges.md), [insurer value](../data-products/insurer-value.md).

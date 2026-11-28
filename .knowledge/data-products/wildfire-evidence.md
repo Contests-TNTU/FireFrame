@@ -30,7 +30,7 @@ For example, the Pinhão demo reports a 23 ha EFFIS perimeter and a 20.96 ha mod
 
 ## Product and port boundaries
 
-Following ODPS, the proposed **product owner** would agree intended uses, access, change notices, and retirement dates with consumers. A **data steward** would investigate missing lineage and failed deliveries. Both roles and the support channel still need assignment; no response time is promised. The proposed interfaces below are logical ports, not deployed endpoints.[^odps]
+Following ODPS, the proposed **product owner** would agree intended uses, access, change notices, and retirement dates with consumers. A **data steward** would investigate missing lineage and failed deliveries. Both roles and the support channel still need assignment; no response time is promised. The proposed interfaces below are logical ports, not deployed endpoints. The [insurer value concept](insurer-value.md) describes the business decisions and pilot measures these evidence deliveries might support.[^odps]
 
 | Port | Proposed content and contract boundary |
 |---|---|
@@ -61,4 +61,4 @@ Keep the **commitment** (for example, no orphaned perimeter features), **measure
 [^odps]: [ODPS](odps.md) for product scope, responsibilities, and ports.
 [^odcs]: [ODCS](odcs.md) for interface semantics, quality rules, and service levels.
 
-Related concepts: [ontology](../ontology.md#data-product-concepts), [processing pipeline](../architecture/pipeline.md).
+Related concepts: [ontology](../ontology.md#data-product-concepts), [insurer value](insurer-value.md), [processing pipeline](../architecture/pipeline.md).

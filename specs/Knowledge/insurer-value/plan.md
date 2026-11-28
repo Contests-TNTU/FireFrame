@@ -1,8 +1,8 @@
 # Plan: the value of wildfire evidence to agricultural insurers
 
-**Status:** Proposed, 2026-11-28. This is a plan for English knowledge-base content, not a product launch or a record of pilot results. Acceptance is tracked in the [knowledge checklist](../requirements-checklist.md#planned-insurer-value-for-perennial-crops).
+**Status:** Implemented, 2026-11-28. The documentation and acceptance updates are complete; no product launch or insurer pilot is claimed. Acceptance is tracked in the [knowledge checklist](../requirements-checklist.md#completed-documentation-changes).
 
-**Destination:** Add `.knowledge/data-products/insurer-value.md` alongside [Wildfire Evidence for Insurers](../../../.knowledge/data-products/wildfire-evidence.md). The new topic should answer *which insurer decision would change, and what would make the service worth buying?* Keep port definitions, provenance rules, and technical release checks in the existing topic.
+**Destination:** Implemented at [`.knowledge/data-products/insurer-value.md`](../../../.knowledge/data-products/insurer-value.md), alongside [Wildfire Evidence for Insurers](../../../.knowledge/data-products/wildfire-evidence.md). The topic answers *which insurer decision might change, and what would make the service worth buying?* Port definitions, provenance rules, and technical release checks remain in the existing topic.
 
 ## What the topic should explain
 
@@ -30,15 +30,15 @@ For a pilot, agree a comparison cohort and record processing time, cost per file
 
 ## Implementation steps
 
-- [ ] T001 [Plan:1.1] **Check the evidence.** Use [the business brief](../../../data/business/README.md), especially sections 2–4 and 6–9, to trace each retained external claim to a primary source. Record its period and scope; label a figure as brief-reported or omit it if the original does not support it. Separate reported facts, team recommendations, and model assumptions.
-- [ ] T002 [Plan:2.1] **Write the business topic.** After T001, create `.knowledge/data-products/insurer-value.md` in English with `status: draft`, the decision table, the geographic roles, and the limits above. Cite `../../data/business/README.md` in its OKF `sources` and attach footnotes to primary-source claims. Link to the [existing insurer delivery](../../../.knowledge/data-products/wildfire-evidence.md) rather than redefining ODCS or ODPS.
-- [ ] T003 [Plan:2.2] **Make the buying decision testable.** In the same topic, show the exposure and break-even calculations, distinguish buyer savings from vendor revenue, and specify a baseline, unit, and decision owner for each pilot measure. Keep crop damage, coverage, payout, price, and ROI unconfirmed unless independently evidenced.
-- [ ] T004 [Plan:3.1] **Publish after review.** Link the topic from the [Data products index](../../../.knowledge/data-products/index.md), [MVP context](../../../.knowledge/product/mvp.md), and existing insurer delivery. Update the [bundle guide](../../../.knowledge/README.md) and REQ-003 to allow dated market sources, and record the addition in the [log](../../../.knowledge/log.md). Recount the bundle, check links and footnotes, then update the [snapshot](../current-state.md) and [acceptance checklist](../requirements-checklist.md). Do not change runtime code or mark a pilot as delivered.
+- [x] T001 [Plan:1.1] **Check the evidence.** Use [the business brief](../../../data/business/README.md), especially sections 2–4 and 6–9, to trace each retained external claim to a primary source. Record its period and scope; label a figure as brief-reported or omit it if the original does not support it. Separate reported facts, team recommendations, and model assumptions.
+- [x] T002 [Plan:2.1] **Write the business topic.** After T001, create `.knowledge/data-products/insurer-value.md` in English with `status: draft`, the decision table, the geographic roles, and the limits above. Cite `../../data/business/README.md` in its OKF `sources` and attach footnotes to primary-source claims. Link to the [existing insurer delivery](../../../.knowledge/data-products/wildfire-evidence.md) rather than redefining ODCS or ODPS.
+- [x] T003 [Plan:2.2] **Make the buying decision testable.** In the same topic, show the exposure and break-even calculations, distinguish buyer savings from vendor revenue, and specify a baseline, unit, and decision owner for each pilot measure. Keep crop damage, coverage, payout, price, and ROI unconfirmed unless independently evidenced.
+- [x] T004 [Plan:3.1] **Publish after review.** Link the topic from the [Data products index](../../../.knowledge/data-products/index.md), [MVP context](../../../.knowledge/product/mvp.md), and existing insurer delivery. Update the [bundle guide](../../../.knowledge/README.md) and REQ-003 to allow dated market sources, and record the addition in the [log](../../../.knowledge/log.md). Recount the bundle, check links and footnotes, then update the [snapshot](../current-state.md) and [acceptance checklist](../requirements-checklist.md). Do not change runtime code or mark a pilot as delivered.
 
-## Requirement mapping
+## Requirement mapping and implementation evidence
 
-| Planned requirement | Plan items | Evidence needed to close it |
+| Requirement | Plan items | Evidence |
 |---|---|---|
-| REQ-011 — Insurer decisions and capability boundaries | 2.1, 2.2 | A reader can identify the decision, responsible role, proposed benefit, and comparison metric before, during, and after a fire. |
-| REQ-012 — Market evidence and its limits | 1.1, 2.1 | Dated source references distinguish the Spanish market, a prospective Ukrainian pilot, the Portuguese demo, and another insurer's deployment. |
-| REQ-013 — Economics and publication | 2.2, 3.1 | A reviewer can reproduce the annual fee, explain what would cover it, find the topic within two links of the bundle root, and distinguish untested assumptions from results. |
+| REQ-011 — Insurer decisions and capability boundaries | 2.1, 2.2 | [Decision table and capability boundary](../../../.knowledge/data-products/insurer-value.md#insurance-decisions-this-evidence-could-support); the MVP and delivery concepts distinguish proposals from current functionality. |
+| REQ-012 — Market evidence and its limits | 1.1, 2.1 | [Market context](../../../.knowledge/data-products/insurer-value.md#market-context-and-entry-assumptions) cites the local ENESA report, Allianz's dated account, and the INGO page as an unverified lead. |
+| REQ-013 — Economics and publication | 2.2, 3.1 | [Illustrative economics](../../../.knowledge/data-products/insurer-value.md#subscription-economics-an-illustrative-buyer-test), root-to-topic index path, and the acceptance records in the [checklist](../requirements-checklist.md). |

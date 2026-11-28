@@ -19,7 +19,7 @@ defines the project vocabulary and relationships.
 - `domain/` — wildfire observation and reliability concepts.
 - `architecture/` — implemented processing flows and boundaries.
 - `data/` — curated demo and validation datasets.
-- `data-products/` — ODCS and ODPS concepts and a proposed wildfire evidence product for insurers and other consumers.
+- `data-products/` — ODCS and ODPS concepts, a proposed wildfire evidence delivery, and the insurer value and pilot hypotheses.
 - `hackathon/` — conditions of the current CASSINI Hackathon edition:
   challenges, evaluation criteria, rules, the Ukraine stage, and
   submission recommendations.
@@ -34,9 +34,12 @@ use YAML frontmatter with a required `type`, cite project sources in
 
 Use repository sources for FireFrame behavior and official organiser
 sources for contest conditions. For data standards, cite the tagged
-publisher schema and record when its version was checked. Separate
-standard requirements from proposed FireFrame policies and implemented
-behavior from the product vision. Mark uncertain or evolving concepts `draft`, and
+publisher schema and record when its version was checked. For insurance
+market figures and third-party deployments, cite the original dated
+publication and state its geography, period, metric, and units. Separate
+standard requirements from proposed FireFrame policies, reported market
+facts from business assumptions, and implemented behavior from the product
+vision. Mark uncertain or evolving concepts `draft`, and
 update the root [change log](log.md) when the bundle changes materially.
 Give edition-specific contest facts a `stale_after` timestamp, record
 discrepancies between organiser sources instead of resolving them
