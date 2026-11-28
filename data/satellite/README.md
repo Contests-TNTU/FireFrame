@@ -14,6 +14,8 @@ Verified European (**Copernicus / ERA5**) GeoJSON (RFC 7946, `[lon, lat]`) and g
 | `pinhao_sentinel_passes.geojson` | 55 footprints | **CDSE STAC** overpass metadata (`5` `sentinel-2-l2a`, `25` `sentinel-3-sl-1-rbt-ntc`, `25` `sentinel-3-olci-1-efr-ntc`) |
 | `pinhao_uav_drone.geojson` | 2 features | Reference `DJI Phantom 4 Pro` position (`uav_photo_2_metadata.JPG`, `12:48:57 UTC`, `24.9 m AGL` / `663.66 m ASL`, `GimbalPitch -28.9°`, `GimbalYaw -46.5°`) + estimated camera LOS ray (`45.1 m`) |
 | `pinhao_kml_burn_cell.geojson` | 1 polygon | Ground-truth prescribed burn cell boundary from `BurnedAreaUAV` KML |
+| `pinhao_terrain_dem_slope.geojson` | 541 features (`236 KB`) | **Copernicus DEM GLO-30 (30 m)** aggregated `~120 m` grid (`626.7–936.7 m` elev, slope `0.0–34.5°`, `uphill_dir`, `slope_fire_risk`: `5` Very Steep, `34` Steep, `292` Moderate, `209` Flat) + `uav_terrain_check` point (`730.2 m`, slope `3.1°`) |
+| `copernicus_dem_pinhao_slope.png` | `240×240` | Georeferenced 30 m terrain slope + hillshade PNG overlay (`pinhaoBounds`) for `Leaflet L.imageOverlay` |
 | `sentinel2_pinhao_2019-03-01_rgb.png` | `240×240` | **Sentinel-2B L2A** True Color (10 m/px) on fire day (`11:33:35 UTC`, smoke plume visible ~73 min before UAV photos) |
 | `sentinel2_pinhao_2019-03-01_swir.png` | `121×121` | **Sentinel-2B L2A** SWIR (`B12/B11/B04`, 20 m/px, `max B12=15092`, active flaming fronts glowing on the ridge) |
 | `sentinel2_pinhao_2019-03-16_swir.png` | `120×120` | Post-fire SWIR burn scar (`2019-03-16`, `6.85%` cloud) |
@@ -49,3 +51,7 @@ L.imageOverlay('/data/satellite/sentinel2_pinhao_2019-03-01_swir.png', pinhaoBou
 5. **Copernicus ERA5 (via Open-Meteo Archive / Live Forecast):**
    - Historical: `https://archive-api.open-meteo.com/v1/archive?latitude=41.39384&longitude=-7.61483&start_date=2019-02-22&end_date=2019-03-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,cloud_cover&timezone=UTC`
    - Live forecast (`1 h` step, also includes `visibility` in meters): `https://api.open-meteo.com/v1/forecast?...&hourly=...,visibility&forecast_days=7&timezone=UTC`
+
+6. **Copernicus DEM GLO-30 (30 m Elevation & Slope COG) + Open-Meteo Elevation Fallback:**
+   - Official 30 m COG (`float32`, DEFLATE + floating-point predictor=3, HTTP `Range` supported, no API key): `https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N41_00_W008_00_DEM/Copernicus_DSM_COG_10_N41_00_W008_00_DEM.tif`
+   - Fast REST point-elevation fallback (90 m Copernicus DEM): `https://api.open-meteo.com/v1/elevation?latitude={lat}&longitude={lon}`
