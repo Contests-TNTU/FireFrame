@@ -1,0 +1,63 @@
+---
+type: Ontology
+title: FireFrame Ontology
+description: Defines the core entities and relationships used to describe FireFrame's wildfire information and its trust signals.
+tags: [ontology, domain-model, wildfire]
+status: draft
+sources:
+  - id: product-context
+    resource: /product/mvp.md
+    title: MVP Product Context
+  - id: reliability-model
+    resource: /domain/reliability.md
+    title: Reliability and Trust Model
+  - id: processing-pipeline
+    resource: /architecture/pipeline.md
+    title: Processing Pipeline
+---
+
+# Purpose
+
+This lightweight ontology gives the MVP and its knowledge documents a
+shared vocabulary. It describes concepts visible in the repository and
+the product idea; it is not a formal interchange schema.
+
+# Core concepts
+
+| Concept | Meaning |
+|---|---|
+| **Wildfire Event** | A real-world fire incident with a geographic extent and a time context. |
+| **Observation** | A source-produced report about an event, such as a satellite perimeter, an aerial image, or a weather measurement. |
+| **Data Source** | The sensor, dataset, service, or platform that produced an observation. |
+| **Sensor Platform** | A platform that acquires observations, such as a satellite or UAV/drone. |
+| **Geospatial Layer** | A collection of spatial features and properties representing one kind of observation or analysis. |
+| **Fire Perimeter** | A polygon or set of polygons representing an observed or derived fire extent. |
+| **Reliability Assessment** | A score and status describing the reliability of a particular signal or observation under a stated method. |
+| **GNSS Position** | A platform location reported by satellite navigation and potentially subject to error or spoofing. |
+| **Reference Imagery** | Georeferenced imagery used to compare a reported platform location with visual/geospatial evidence. |
+| **Risk Asset** | Infrastructure or other mapped asset whose exposure is evaluated relative to a fire perimeter. |
+| **Processing Run** | A particular execution of image segmentation, georeferencing, or reliability analysis that produces derived output. |
+
+# Relationships
+
+- A **Wildfire Event** is described by one or more **Observations**.
+- An **Observation** is produced by a **Data Source**; where applicable, the source is hosted by a **Sensor Platform**.
+- An **Observation** may be represented as a **Geospatial Layer** containing a **Fire Perimeter**.
+- A **Reliability Assessment** applies to a specific observation or position and is meaningful only together with its method and evidence.
+- A **GNSS Position** may be checked against **Reference Imagery** or observed camera motion to produce a **Reliability Assessment**.
+- A **Processing Run** transforms source observations into derived layers or assessments.
+- A **Risk Asset** can be associated with an event or perimeter by spatial proximity; proximity is not itself proof of damage.
+
+## Modeling rules
+
+1. Keep measured/source-reported values distinct from derived values and simulated test values.
+2. Record source, capture/valid time, and spatial reference when the data provides them; never invent missing metadata.
+3. Keep reliability scoped to the checked signal. A GNSS reliability score is not a confidence score for fire segmentation or perimeter accuracy.
+4. Distinguish `unverified` (insufficient comparison evidence) from a low reliability score.
+5. Treat satellite, UAV, weather, terrain, and infrastructure layers as different evidence types, not interchangeable ground truth.
+6. Preserve uncertainty and provenance when multiple observations are combined; do not imply a fused operational product exists until implemented.
+
+# Links
+
+See the [reliability model](domain/reliability.md), [processing pipeline](architecture/pipeline.md), and [MVP context](product/mvp.md).
+
