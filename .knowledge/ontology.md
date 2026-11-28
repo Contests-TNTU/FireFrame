@@ -14,6 +14,12 @@ sources:
   - id: processing-pipeline
     resource: /architecture/pipeline.md
     title: Processing Pipeline
+  - id: data-contract
+    resource: /data-products/odcs.md
+    title: Open Data Contract Standard
+  - id: data-product
+    resource: /data-products/odps.md
+    title: Open Data Product Standard
   - id: hackathon-edition
     resource: /hackathon/edition.md
     title: 12th CASSINI Hackathon - EU Space for Peace and Resilience
@@ -65,6 +71,21 @@ the product idea; it is not a formal interchange schema.
 4. Distinguish `unverified` (insufficient comparison evidence) from a low reliability score.
 5. Treat satellite, UAV, weather, terrain, and infrastructure layers as different evidence types, not interchangeable ground truth.
 6. Preserve uncertainty and provenance when multiple observations are combined; do not imply a fused operational product exists until implemented.
+
+# Data product concepts
+
+| Concept | Meaning in FireFrame |
+|---|---|
+| **Data Product** | An offering with a purpose, owner, consumers, and lifecycle. The **Open Data Product Standard (ODPS)** describes the product and its ports.[^data-product] |
+| **Input Port / Output Port** | An input identifies a dependency the product consumes. An output identifies an interface a consumer can use, such as a delivery of fire perimeters or their provenance manifest. |
+| **Data Contract** | A versioned agreement about a dataset interface: its schema, field meanings, quality rules, and service levels. The **Open Data Contract Standard (ODCS)** describes this agreement.[^data-contract] |
+| **Data Consumer** | A party relying on a particular port and contract version, such as an insurer that needs to trace a perimeter to its source. |
+| **Quality Rule / Test Result** | A rule states a checkable condition. A result records whether a named delivery met it, based on a measurement. Neither is an independent accuracy assessment. |
+
+In the [proposed wildfire evidence product](data-products/wildfire-evidence.md), each output port version would reference one contract by ID. The product owner and its consumers would agree on changes to that interface. A delivered **Geospatial Layer** carries **Observations** from identifiable **Data Sources**; it may include a **Reliability Assessment** of a GNSS position. A passing contract test does not extend that assessment to the whole layer.
+
+[^data-contract]: [ODCS concept and tagged schema](data-products/odcs.md).
+[^data-product]: [ODPS concept and port definitions](data-products/odps.md).
 
 # Contest concepts
 

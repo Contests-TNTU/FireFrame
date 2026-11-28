@@ -33,8 +33,9 @@ project overview.[^readme]
 - **Insurers and landholders** may use traceable, timestamped fire
   evidence to support post-fire assessment and recovery workflows.
 
-These are intended users and value propositions, not evidence of deployed
-customer workflows.
+The [wildfire evidence product](../data-products/wildfire-evidence.md)
+shows how an insurer could trace a perimeter to its source. These are
+intended uses, not evidence of deployed customer workflows.
 
 ## MVP focus
 

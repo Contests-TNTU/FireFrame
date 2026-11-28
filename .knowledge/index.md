@@ -16,5 +16,6 @@ okf_version: "0.2"
 * [Domain](domain/) - observations, reliability, and trust interpretation.
 * [Architecture](architecture/) - current processing flows and implementation boundaries.
 * [Data](data/) - primary demo and secondary validation datasets.
+* [Data products](data-products/) - data contracts (ODCS), product descriptions (ODPS), and proposed wildfire evidence for insurers.
 * [Hackathon](hackathon/) - CASSINI contest conditions: challenges, evaluation criteria, rules, Ukraine stage, and recommendations.
 
