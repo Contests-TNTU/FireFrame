@@ -1,0 +1,381 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-22",
+        "fwi": 1.64,
+        "effis_danger_class": "Very Low",
+        "ffmc": 81.42,
+        "dmc": 5.64,
+        "dc": 7.27,
+        "isi": 2.67,
+        "bui": 5.34,
+        "temp_c": 12.6,
+        "rh_pct": 56,
+        "wind_kmh": 13.8,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-23",
+        "fwi": 0.96,
+        "effis_danger_class": "Very Low",
+        "ffmc": 83.26,
+        "dmc": 6.48,
+        "dc": 9.44,
+        "isi": 2.01,
+        "bui": 6.23,
+        "temp_c": 13.7,
+        "rh_pct": 60,
+        "wind_kmh": 3.7,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-24",
+        "fwi": 3.02,
+        "effis_danger_class": "Very Low",
+        "ffmc": 85.74,
+        "dmc": 7.62,
+        "dc": 11.68,
+        "isi": 3.44,
+        "bui": 7.4,
+        "temp_c": 14.1,
+        "rh_pct": 47,
+        "wind_kmh": 7.7,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-25",
+        "fwi": 3.48,
+        "effis_danger_class": "Very Low",
+        "ffmc": 86.49,
+        "dmc": 8.82,
+        "dc": 14.17,
+        "isi": 3.58,
+        "bui": 8.62,
+        "temp_c": 15.5,
+        "rh_pct": 49,
+        "wind_kmh": 6.4,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-26",
+        "fwi": 5.54,
+        "effis_danger_class": "Low",
+        "ffmc": 86.54,
+        "dmc": 9.94,
+        "dc": 16.56,
+        "isi": 5.18,
+        "bui": 9.75,
+        "temp_c": 14.9,
+        "rh_pct": 51,
+        "wind_kmh": 13.6,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-27",
+        "fwi": 5.26,
+        "effis_danger_class": "Low",
+        "ffmc": 86.58,
+        "dmc": 10.81,
+        "dc": 18.59,
+        "isi": 4.69,
+        "bui": 10.64,
+        "temp_c": 12.9,
+        "rh_pct": 56,
+        "wind_kmh": 11.5,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-02-28",
+        "fwi": 4.13,
+        "effis_danger_class": "Very Low",
+        "ffmc": 87.48,
+        "dmc": 12.0,
+        "dc": 20.59,
+        "isi": 3.51,
+        "bui": 11.82,
+        "temp_c": 12.8,
+        "rh_pct": 40,
+        "wind_kmh": 3.2,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.634825143461111,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.37884
+            ],
+            [
+              -7.59483485653889,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.40884
+            ],
+            [
+              -7.634825143461111,
+              41.37884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "fire_risk_fwi_7d",
+        "event": "Torre do Pinhao (BurnedAreaUAV)",
+        "date": "2019-03-01",
+        "fwi": 3.82,
+        "effis_danger_class": "Very Low",
+        "ffmc": 85.92,
+        "dmc": 12.85,
+        "dc": 22.76,
+        "isi": 3.14,
+        "bui": 12.69,
+        "temp_c": 13.7,
+        "rh_pct": 66,
+        "wind_kmh": 5.4,
+        "rain_mm": 0.0,
+        "source": "Copernicus ERA5 (Open-Meteo Archive) + Canadian FWI (EFFIS method)"
+      }
+    }
+  ]
+}

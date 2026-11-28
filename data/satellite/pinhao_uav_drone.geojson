@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset": "BurnedAreaUAV",
+    "location": "Torre do Pinhao, Portugal",
+    "date_utc": "2019-03-01"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6148239,
+          41.3938438
+        ]
+      },
+      "properties": {
+        "layer": "uav_position",
+        "dataset": "BurnedAreaUAV",
+        "name": "DJI Phantom 4 Pro (uav_photo_2_metadata.JPG)",
+        "timestamp_utc": "2019:03:01 12:48:57",
+        "altitude_asl_m": 663.66,
+        "relative_altitude_agl_m": 24.9,
+        "gimbal_pitch_deg": -28.9,
+        "gimbal_yaw_deg": -46.5,
+        "focal_length_mm": 8.8,
+        "marker-color": "#2563eb",
+        "marker-symbol": "airfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.6148239,
+            41.3938438
+          ],
+          [
+            -7.6152157,
+            41.3941227
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "uav_camera_los",
+        "name": "Estimated camera line-of-sight ray (from RelativeAltitude & GimbalPitch/Yaw)",
+        "estimated_ground_distance_m": 45.1,
+        "stroke": "#2563eb",
+        "stroke-width": 2
+      }
+    }
+  ]
+}

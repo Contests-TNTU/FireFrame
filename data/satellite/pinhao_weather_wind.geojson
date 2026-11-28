@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.61483,
+          41.39384
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2019-03-01T11:00",
+        "temperature_c": 12.2,
+        "relative_humidity_pct": 68,
+        "wind_speed_kmh": 1.4,
+        "wind_from_deg": 180.0,
+        "spread_towards": "N",
+        "cloud_cover_pct": 66,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.61483,
+          41.39384
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2019-03-01T12:00",
+        "temperature_c": 12.4,
+        "relative_humidity_pct": 68,
+        "wind_speed_kmh": 3.7,
+        "wind_from_deg": 151.0,
+        "spread_towards": "NW",
+        "cloud_cover_pct": 63,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.61483,
+          41.39384
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2019-03-01T13:00",
+        "temperature_c": 13.7,
+        "relative_humidity_pct": 66,
+        "wind_speed_kmh": 5.4,
+        "wind_from_deg": 217.0,
+        "spread_towards": "NE",
+        "cloud_cover_pct": 54,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.61483,
+            41.39384
+          ],
+          [
+            -7.611587,
+            41.397068
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "wind_spread_vector",
+        "timestamp_utc": "2019-03-01T13:00",
+        "wind_speed_kmh": 5.4,
+        "spread_towards": "NE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.61483,
+          41.39384
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2019-03-01T14:00",
+        "temperature_c": 14.7,
+        "relative_humidity_pct": 58,
+        "wind_speed_kmh": 13.0,
+        "wind_from_deg": 268.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 80,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.61483,
+          41.39384
+        ]
+      },
+      "properties": {
+        "layer": "weather_point",
+        "timestamp_utc": "2019-03-01T15:00",
+        "temperature_c": 13.5,
+        "relative_humidity_pct": 64,
+        "wind_speed_kmh": 16.6,
+        "wind_from_deg": 288.0,
+        "spread_towards": "E",
+        "cloud_cover_pct": 52,
+        "precipitation_mm": 0.0,
+        "source": "Open-Meteo Historical Archive (Copernicus ERA5)"
+      }
+    }
+  ]
+}
