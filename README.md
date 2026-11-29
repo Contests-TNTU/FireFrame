@@ -14,6 +14,8 @@ Challenge #2: *Space-enabled crisis response and civil resilience*
 
 ![Sentinel-2 true-colour and shortwave-infrared images of Torre do Pinhão before, during and after the burn](data/satellite/sentinel2_pinhao_timeseries.png)
 
+Contains modified Copernicus Sentinel data 2019. See [data credits](THIRD_PARTY_NOTICES.md#data-and-media).
+
 | When | What to open | What to look for |
 |---|---|---|
 | Before | [Fire Weather Index](data/satellite/pinhao_fire_risk_7d.geojson) | Compare `date` and `fwi` over the week leading up to the burn. This reconstruction uses Copernicus ERA5 weather; it is not a forecast issued in 2019. |
@@ -74,3 +76,9 @@ See the [insurer use cases and pilot measures](.knowledge/data-products/insurer-
 - Phone: [+38 067 324 6141](tel:+380673246141)
 - Email: [sales@rework-space.com](mailto:sales@rework-space.com)
 - Website: [www.rework-space.com](https://www.rework-space.com/)
+
+## License
+
+The original FireFrame application code in [`backend/`](backend/), [`frontend/`](frontend/) and [`scripts/`](scripts/) is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+
+This grant does not cover third-party software or skills, datasets and derived map layers, model weights, publications, pitch media or logos. See [Third-party notices](THIRD_PARTY_NOTICES.md) for attribution and applicable terms. Where no separate permission is stated, do not assume that an asset may be redistributed.
