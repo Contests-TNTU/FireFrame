@@ -1,0 +1,20 @@
+metadata:
+  generated: "2026-11-28"
+  source_plan: ../plan.md
+  target_tasks: ../plan.md#implementation-steps
+summary:
+  total_plan_items: 4
+  total_tasks_generated: 4
+phases:
+  - phase_name: Check sources
+    items:
+      - {item_id: "1.1", tasks: [T001]}
+  - phase_name: Write the topic
+    items:
+      - {item_id: "2.1", tasks: [T002]}
+      - {item_id: "2.2", tasks: [T003]}
+  - phase_name: Publish and validate
+    items:
+      - {item_id: "3.1", tasks: [T004]}
+missing_plan_items: []
+orphan_tasks: []
