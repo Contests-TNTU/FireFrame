@@ -55,6 +55,14 @@ The MVP provides processing scripts and prepared layers. Live ingestion, automat
 | Maksym Farenyk | Business Developer |
 | Roman Gashynskyi | AI / Computer Vision Engineer |
 | Ihor Marchenko | Computer Vision & GNSS Spoofing Specialist |
-| Vitaly Brevus | Business Consultant |
+| Vitaly Brevus | Team Coordinator & Business Consultant |
 | Vladyslav Cherkashyn | Data Analyst |
 | Dmytro Sokolov | Data Researcher |
+
+### Coordinator contact
+
+**Vitaly BREVUS** · Rework-Space · Ternopil, Ukraine
+
+- Phone: [+38 067 324 6141](tel:+380673246141)
+- Email: [sales@rework-space.com](mailto:sales@rework-space.com)
+- Website: [www.rework-space.com](https://www.rework-space.com/)
