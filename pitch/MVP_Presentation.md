@@ -161,3 +161,57 @@ Related publication: V. Brevus, H. Brevus, R. Gashynskyi, A. Kashosi and R. Yuze
 <!-- Speaker notes:
 This is background on earlier multisensor work. The placement and publication belong to DroneSight; the FireFrame result presented today is the wildfire prototype and its documented GNSS experiment.
 -->
+
+---
+
+## Pitch review and recommendations (rehearsal only)
+
+**First change to make:** show the same drone frame twice. The fire pixels stay the same; the reported location changes. That comparison explains both the innovation and why someone reviewing a fire map should care.
+
+| Priority · slides | What the jury may miss | Recommended change |
+|---|---|---|
+| 1 · 1, 4–5 | “Trust” sounds like a verdict on the whole map. The strongest result is in the speaker notes, while the downloadable contours have no scores attached. | Prepare two labelled outputs from the [documented GNSS experiment](../backend/src/trust_rate/README.md): baseline and simulated 50 m jump, using the same affected frame. Put the position status beside each contour. Caption the pair **“Simulated displacement; unchanged fire mask.”** Explain that the flag calls for a second location check, not rejection of the image. |
+| 2 · 2–3, 5 | The EU totals establish scale, but not which decision the prototype improves or why Copernicus matters. The example is a prescribed burn, not an insurance claim. | Keep one scale figure. Introduce the reviewer's question before the replay: *“Is the drone contour reliable enough to prioritise this parcel for inspection?”* Show what EFFIS contributes (event extent), what Sentinel-2 adds (vegetation change) and what only the drone check tests (position). Label the parcel decision as an illustrative use, not a result from Portugal. |
+| 3 · 4–5 | A successful jump test can sound like field accuracy. A reviewer also needs to know how often there is no usable comparison. | Put the limitation next to the result: the 50 m jump was simulated on an assumed hover. Contrast it with the separate FLAME 3 photo test: only **34 of 60** during-fire photos matched the reference. Show `unverified` as a legitimate outcome. |
+| 4 · 6–7, 9 | EU losses and a competitor's insurer deployment show a problem, not demand for FireFrame. Two proposed revenue channels can obscure who should act first. | Lead with one buyer and one ask: an agricultural insurer's claims lead willing to replay comparable perennial-crop fire claims. Keep the landholder subscription as a later channel. Agree up front what reduction in median review time would justify a paid trial, without hiding escalations or added handling cost. |
+| 5 · 8, 11 | A list of roles and a prior award does not show who delivered this prototype. | Have each presenter point to their contribution: a generated contour, a position-check result, a Copernicus layer or the pilot comparison. Keep the DroneSight award in backup. Have the source and licence of the segmentation weights ready before offering a fully reproducible rerun. |
+
+These changes target the jury's [relevance, innovation and team criteria](../.knowledge/hackathon/evaluation.md) without adding slides to the live pitch.
+
+## Likely jury questions and short answers
+
+**1. What does FireFrame add if we already have EFFIS or a satellite alert service?**
+
+An alert helps find an event. It does not tell a reviewer whether a particular drone contour was plotted where the camera actually saw it. We check the drone position and keep the result alongside the dated satellite evidence. That can complement an alert service; we are not claiming competitors lack this capability.
+
+**2. Which European space data do you actually use? Does Galileo verify the position?**
+
+In the Portugal replay, EFFIS supplies the burnt-area perimeter, Sentinel-2 imagery shows vegetation change, and ERA5 weather supports the historical fire-danger reconstruction. None supplies the drone's trust label. The demonstrated checks use a reference orthophoto or motion between video frames, not Galileo authentication or EGNOS. See the [layer catalogue](../data/satellite/README.md).
+
+**3. If the score is 0.8, is the contour 80% accurate? What if smoke hides the ground?**
+
+No. The score describes agreement between the reported drone position or movement and the imagery; it is not a calibrated probability. If the check cannot establish a match, it reports `null` / `unverified`. The reviewer should seek another observation rather than treating missing evidence as proof of spoofing. See the [score interpretation](../.knowledge/domain/reliability.md).
+
+**4. Did you detect a real spoofing incident? How quickly did the prototype respond?**
+
+No real attack is claimed. In the 15-minute video replay, a simulated 50 m jump was flagged at the first affected one-second sample; none of the 300 preceding samples was flagged. The video lacks per-frame GNSS telemetry. A next test would use independently referenced flight tracks and report missed detections, false alarms and unmatched frames separately.
+
+**5. Why does one layer say 23 ha and another 20.96 ha? Which figure should an insurer use?**
+
+EFFIS maps 23 ha of burnt extent; 20.96 ha is the Sentinel-2 **moderate-or-higher severity core**. The second figure answers a narrower question, so the difference is not a perimeter accuracy test. Neither figure tells us which trees died or what the policy covers. An adjuster can use both to plan an inspection.
+
+**6. Can we run it live on our own drone today?**
+
+You can inspect the [prepared replay](../README.md#explore-the-demo) now. Regenerating polygons requires footage, camera metadata and compatible model weights; position checks also need suitable reference imagery or comparable video motion. The MVP consists of scripts and prepared layers, not a deployed live alert service. The proposed first trial is a historical replay.
+
+**7. Who would pay, and have you secured that customer?**
+
+We are seeking an agricultural insurer that covers fire damage to perennial crops, starting with nut orchards. The claims lead would test whether the evidence helps decide when to send an adjuster. We are proposing a free pilot, not announcing a signed partner, validated price or proven savings.
+
+**8. How would we know the pilot helped rather than just adding another map?**
+
+Compare similar historical claims under the insurer's usual process and with FireFrame. Measure median hours from first notice of loss to the first recorded next step, such as a site visit or a request for evidence. Also compare cost per file and report escalated or incomplete cases. Agree the success threshold with the insurer before reviewing the results. See the [pilot measures](../.knowledge/data-products/insurer-value.md).
+
+**9. What is FireFrame's work, and what did you reuse?**
+
+Our prototype turns fire masks into georeferenced contours and links those contours to a separate position check. BurnedAreaUAV supplies source imagery; Copernicus supplies context layers; the segmentation workflow takes a supplied YOLO model. DroneSight is earlier work, not a FireFrame award. The [pipeline](../.knowledge/architecture/pipeline.md) shows those boundaries; we should not claim to have trained the weights during the hackathon without documenting their origin.
