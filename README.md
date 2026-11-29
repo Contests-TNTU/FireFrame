@@ -32,9 +32,17 @@ The check can attach a `trust_rate` from 0 to 1 to a polygon. **It scores the dr
 
 - **Response teams and forestry services** could use a recent drone contour to refine a coarse satellite observation, while seeing when the drone position needs a second check.
 - **Landholders** are the proposed subscription customers, paying per hectare per season. The initial focus is perennial crops: an orchard fire can cost both this year's harvest and trees that took years to grow.
-- **Insurers** could use dated, source-labelled perimeters to prioritise inspections. The proposed route to market is a free pilot, then an insurer partnership and subscriptions for interested clients. A useful [pilot measure](.knowledge/data-products/insurer-value.md) is time to initial claim triage compared with the insurer's usual process. The adjuster, not FireFrame, decides the claim.
+- **Agricultural insurers** could use dated fire perimeters to decide which reported losses need a site visit. The adjuster, not FireFrame, assesses damage and applies the policy. A free pilot is the proposed first step towards a partnership and subscriptions for interested clients.
 
 The MVP provides processing scripts and prepared layers. Live ingestion, automated alerts and reliability scores for other sources are [product goals](.knowledge/product/mvp.md), not features of this demo.
+
+## Seeking an agricultural insurance pilot partner
+
+Our ideal customer is an insurer that specialises in agriculture and writes fire cover for **perennial crops**: nut orchards first, then other fruit orchards, vineyards and olive groves. We are looking for a claims team that can select comparable historical fire claims, confirm whether each policy covers the harvest, the planting itself or both, and authorise the use of the relevant parcel boundaries.
+
+**How we would measure value:** the insurer's claims lead would compare its usual review process with the same process supported by FireFrame's dated fire perimeters. The primary measure is **median hours from first notice of loss to the first recorded decision on the next step** (for example, scheduling a site visit or requesting more evidence). We would also compare handling cost per file and report cases with missing evidence or escalations rather than excluding them. The pilot would test whether FireFrame saves time; no savings are assumed.
+
+See the [insurer use cases and pilot measures](.knowledge/data-products/insurer-value.md) or [contact the coordinator](#coordinator-contact) to discuss a pilot.
 
 ## Repository guide
 
