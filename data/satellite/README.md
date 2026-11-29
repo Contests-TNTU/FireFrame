@@ -10,6 +10,7 @@ Verified European (**Copernicus / ERA5**) GeoJSON (RFC 7946, `[lon, lat]`) and g
 |---|---:|---|
 | `pinhao_fire_risk_7d.geojson` | 8 polygons | Daily 7-day pre-fire + fire-day **FWI** (`2019-02-22 .. 2019-03-01`, Copernicus ERA5 + Canadian FWI: `1.64 Very Low` → peak `5.54 Low` on `2019-02-26` → `3.82 Very Low` on `2019-03-01`) |
 | `pinhao_effis_burnt_area.geojson` | 1 polygon | Official **Copernicus EFFIS WFS** burnt area (`id=18033`, `AREA_HA=23`, `COMMUNE=Torre do Pinhão`, `FIREDATE=2019-03-01`), axis-normalized to `[lon, lat]` |
+| `pinhao_effis_error_zone.geojson` | 1 polygon | 500 m position-error buffer around the EFFIS burnt area (`effis_id`, `buffer_m`, `area_ha`), made by `scripts/make_effis_error_zone.py` |
 | `pinhao_weather_wind.geojson` | 6 features | Hourly **Copernicus ERA5** weather (`11:00–15:00 UTC`, 1 h step: `12.2–14.7 °C`, `RH 58–68%`, cloud `52–80%`, rain `0.0 mm`, wind `1.4 → 16.6 km/h` shifting `N → NW → NE → E`) + `wind_spread_vector` at `13:00 UTC` |
 | `pinhao_sentinel_passes.geojson` | 55 footprints | **CDSE STAC** overpass metadata (`5` `sentinel-2-l2a`, `25` `sentinel-3-sl-1-rbt-ntc`, `25` `sentinel-3-olci-1-efr-ntc`) |
 | `pinhao_uav_drone.geojson` | 2 features | Reference `DJI Phantom 4 Pro` position (`uav_photo_2_metadata.JPG`, `12:48:57 UTC`, `24.9 m AGL` / `663.66 m ASL`, `GimbalPitch -28.9°`, `GimbalYaw -46.5°`) + estimated camera LOS ray (`45.1 m`) |
